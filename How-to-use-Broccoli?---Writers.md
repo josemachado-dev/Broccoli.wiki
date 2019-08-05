@@ -34,9 +34,6 @@ You can edit the table name by changing it in the input above the table.
 ## How to open a Broccoli Table (.json)?
 Click the "Browse..." button, and select the file you want to open.
 ![Browse File](https://github.com/josemachado-dev/improved-broccoli/blob/master/img/BrowseFile.png)
-<br>
 Once you have the file selected, click the "Open File" button.
-> Attention: opening a file resets the table you currently have! Be sure to save the current table before opening a new one!
-<br>
-
 ![Open File](https://github.com/josemachado-dev/improved-broccoli/blob/master/img/OpenFle.png)
+> Attention: opening a file resets the table you currently have! Be sure to save the current table before opening a new one!
